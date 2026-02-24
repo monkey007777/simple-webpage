@@ -1,0 +1,43 @@
+html {
+  /* px means "pixels". The base font size is now 10 pixels high */
+  font-size: 10px;
+  /* Replace PLACEHOLDER with the font-family property value you got from Google Fonts */
+  font-family: "Roboto", sans-serif;
+}
+h1{
+    font-size: 30px;
+    text-align: center;
+    margin: 0;
+  padding: 20px 0;
+  color: #00539f;
+
+}
+p,
+li{
+    font: 16px;
+    line-height: 2;
+    letter-spacing: 1px;
+}
+html {
+  background-color: #dbd8d6ef;
+}
+
+body {
+  width: 600px;
+  margin: 0 auto;
+  background-color: #dbd8d6ef;
+  padding: 0 20px 20px 20px;
+  border: 5px solid rgba(224, 218, 218, 0.164);
+}
+
+img {
+    display: block;
+    margin: auto;
+    max-width: 100%;
+}
+button {
+      color: green,
+      
+}
+      
+     
